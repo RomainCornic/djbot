@@ -1,0 +1,106 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "📦 UV: Sync dependencies",
+      "type": "shell",
+      "command": "uv sync",
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": false
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      }
+    },
+    {
+      "label": "📦 UV: Add package",
+      "type": "shell",
+      "command": "uv add ${input:packageName}",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      }
+    },
+    {
+      "label": "🧪 Run: All Tests",
+      "type": "shell",
+      "command": "uv run pytest tests/ -v",
+      "problemMatcher": [],
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "⚡ Ruff: Format all",
+      "type": "shell",
+      "command": "uv run ruff format .",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      }
+    },
+    {
+      "label": "⚡ Ruff: Check & Fix",
+      "type": "shell",
+      "command": "uv run ruff check --fix .",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      }
+    },
+    {
+      "label": "🎵 Pyrekordbox: Run main",
+      "type": "shell",
+      "command": "uv run python src/backend/main.py",
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "🔄 Watch: Auto-reload on changes",
+      "type": "shell",
+      "command": "uv run watchdog src/backend/main.py",
+      "problemMatcher": [],
+      "isBackground": true,
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "🧹 Clean: Cache & artifacts",
+      "type": "shell",
+      "command": "rm -rf __pycache__ .pytest_cache .ruff_cache .mypy_cache dist *.egg-info",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "id": "packageName",
+      "type": "promptString",
+      "description": "Nom du package à ajouter",
+      "default": ""
+    }
+  ]
+}

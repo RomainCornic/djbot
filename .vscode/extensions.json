@@ -1,0 +1,26 @@
+{
+  "recommendations": [
+    // ✅ ESSENTIELS - Ne pas skipper ces extensions
+    "ms-python.python",              // Python officiel
+    "ms-python.vscode-pylance",      // IntelliSense surpuissant
+    "charliermarsh.ruff",            // Ruff - lint/format ultra-rapide ⚡
+    "ms-python.debugpy",             // Debugging
+    
+    // 🔥 PRODUCTIVITÉ - Fortement recommandé
+    "tamasfe.even-better-toml",      // pyproject.toml syntax highlighting
+    "usernamehw.errorlens",          // Errors inline (game changer!)
+    "eamodio.gitlens",               // Git superchargé
+    
+    // 🎨 QUALITÉ DE VIE
+    "pkief.material-icon-theme",     // Icônes fichiers jolies
+    "oderwat.indent-rainbow",        // Indentation colorée
+    "streetsidesoftware.code-spell-checker", // Spell check
+    
+    // 📝 MARKDOWN & DOCS
+    "davidanson.vscode-markdownlint", // README.md
+    "yzhang.markdown-all-in-one",    // Markdown shortcuts
+    
+    // 🤖 OPTIONNEL (mais top)
+    "github.copilot"                 // AI Assistant (si tu l'as)
+  ]
+}
